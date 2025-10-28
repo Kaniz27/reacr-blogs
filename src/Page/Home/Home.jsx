@@ -23,10 +23,10 @@ const Home = () => {
     
   }
   return (
-    <div className=" container mx-auto px-24 mt-12">
-      <div className="grid grid-cols-12 gap-4">
-        <div className="col-span-8 border">
-          <Blogs></Blogs>
+    <div className=" container mx-auto px-24 pt-12">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div className="col-span-8 ">
+          <Blogs blogs={blogs}></Blogs>
         </div>
         <div className="col-span-4 border border-gray-200 px-4 py-4 rounded-md">
           <Category categories={categories}  handleCategoryId={ handleCategoryId}></Category>

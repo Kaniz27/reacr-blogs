@@ -12,9 +12,11 @@ function App() {
     <>
     <TopHeader></TopHeader>
      <Header></Header>
-      <Home></Home>
+      <div className='bg-[#f5f5fa]'>
+        <Home></Home>
       <Footer></Footer>
       
+      </div>
        
     </>
   )

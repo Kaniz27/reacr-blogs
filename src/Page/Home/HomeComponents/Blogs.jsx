@@ -1,9 +1,15 @@
 import React from 'react';
+import BlogCard from './BlogCard';
 
-const Blogs = () => {
+const Blogs = ({blogs}) => {
+    const sortBlogs=[...blogs].sort((a,b)=>b.views-a.views)
     return (
         <div>
-            blog
+           <div>
+            {
+              sortBlogs.map(blog=><BlogCard blog={blog}></BlogCard>)
+            }
+           </div>
         </div>
     );
 };

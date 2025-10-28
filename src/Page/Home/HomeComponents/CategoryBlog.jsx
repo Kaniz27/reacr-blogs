@@ -1,7 +1,9 @@
-import React from 'react';
+import React from "react";
 
-const CategoryBlog = ({ blogs ,categoryId}) => {
-    const filterBlogs= categoryId? blogs.filter(blog=>blog.category_id==categoryId):blogs
+const CategoryBlog = ({ blogs, categoryId }) => {
+  const filterBlogs = categoryId
+    ? blogs.filter((blog) => blog.category_id == categoryId)
+    : blogs;
   return (
     <div className="mt-4">
       <div>
@@ -17,9 +19,14 @@ const CategoryBlog = ({ blogs ,categoryId}) => {
             />
             <div>
               <p className="font-semibold text-gray-800">{blog.title}</p>
-              <p className="text-xs text-gray-500 mt-1">
-                {blog.short_description}
+              <div className=" justify-between items-center">
+                <p className="text-xs text-gray-500 font-bold mt-1">
+                {blog.author}
               </p>
+              <button className="text-xs mt-2 font-normal bg-[#fb5875] hover:bg-pink-600 text-white px-1 py-1 rounded-md transition-colors">
+                Read Blog
+              </button>
+              </div>
             </div>
           </div>
         ))}
